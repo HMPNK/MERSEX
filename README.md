@@ -47,7 +47,7 @@ bash MERSEX.sh > mersex.log 2>&1 &
 
 ### Published sex markers identified by MERSEX 
 Sven Wuertz, Johnny Ogunji, Eva Kreuz, Miracle Ogbu, Sascha Behrens, Matthias Stöck, Heiner Kuhl,
-Identification of a male-specific bmpr1baY candidate sex determining gene enables PCR-based sex identification in African arowana (Heterotis niloticus),
+**Identification of a male-specific bmpr1baY candidate sex determining gene enables PCR-based sex identification in African arowana (Heterotis niloticus)**,
 Aquaculture, 2026, 744830, ISSN 0044-8486, https://doi.org/10.1016/j.aquaculture.2026.744830
 
 
